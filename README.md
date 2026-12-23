@@ -34,7 +34,7 @@ Estudiante de la Tecnicatura Universitaria en Inteligencia Artificial en la Univ
 <p><img src="assets/unahur.jpg" width="65%" alt="Edificio N.° 3 de la Universidad Nacional de Hurlingham"></p>
 
 - **[Cálculo · ejercicios resueltos](https://github.com/javierpereyra-ciencias/calculo-unahur)**<br>
-  Soluciones paso a paso para quienes cursan la materia. Primera unidad disponible: inyectividad, sobreyectividad e inversa.
+  Soluciones paso a paso para quienes cursan la materia. Unidades disponibles: funciones inversas (3) y familias de funciones, de polinómicas a trigonométricas (4).
 
 ## Con qué trabajo
 
