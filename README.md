@@ -10,21 +10,21 @@ Soy docente de Ciencias Naturales y hago sitios web para mis clases: apuntes, si
 
 ## Proyecto principal
 
-**[Ciencias Naturales · 1.° año](https://naturles1.vercel.app)** · [código](https://github.com/JavierPereyra2023/Naturles1)
+**[Ciencias Naturales · 1.° año](https://naturles1.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/Naturles1)
 
 Química, Física y Biología para primer año de secundaria, con modelos 3D de órganos, centrales de energía y cohetes, evaluaciones interactivas y un podcast de 14 episodios.
 
 ## Más proyectos
 
-- **[Explorando la materia](https://fuentes-de-energ-a.vercel.app)** · [código](https://github.com/JavierPereyra2023/Fuentes-de-Energ-a)<br>
+- **[Explorando la materia](https://fuentes-de-energ-a.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/Fuentes-de-Energ-a)<br>
   Del átomo a la energía nuclear y las demás fuentes de energía, con modelos 3D.
-- **[Clases de electricidad y magnetismo](https://corriente-electrica.vercel.app)** · [código](https://github.com/JavierPereyra2023/Corriente-electrica)<br>
+- **[Clases de electricidad y magnetismo](https://corriente-electrica.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/Corriente-electrica)<br>
   Apuntes imprimibles, de la corriente eléctrica a la óptica, con ejemplos resueltos.
-- **[Física · 5.° año](https://fisica-5.vercel.app)** · [código](https://github.com/JavierPereyra2023/fisica_5)<br>
+- **[Física · 5.° año](https://fisica-5.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/fisica_5)<br>
   Vectores, electricidad, magnetismo, circuitos y óptica, con simuladores.
-- **[Física para secundaria](https://4to-fisica.vercel.app)** · [código](https://github.com/JavierPereyra2023/4to-fisica-)<br>
+- **[Física para secundaria](https://4to-fisica.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/4to-fisica-)<br>
   Energía, calor y circuitos, con calculadora y cuestionario.
-- **[Filosofía e historia de la ciencia](https://filosof-a-experimental.vercel.app)** · [código](https://github.com/JavierPereyra2023/Filosof-a-Experimental-)<br>
+- **[Filosofía e historia de la ciencia](https://filosof-a-experimental.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/Filosof-a-Experimental-)<br>
   Programa de 6.° año en siete unidades, con casos de estudio.
 
 ## Con qué trabajo
