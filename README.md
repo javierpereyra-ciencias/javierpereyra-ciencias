@@ -1,0 +1,40 @@
+# Javier Pereyra
+
+Soy docente de Ciencias Naturales y hago sitios web para mis clases: apuntes, simulaciones y modelos 3D que se abren en el navegador, sin instalar nada.
+
+<p>
+  <a href="https://naturles1.vercel.app/unidades/biologia/cuerpo-humano/circulacion.html"><img src="assets/corazon.jpg" width="32%" alt="Modelo 3D interactivo del corazón humano"></a>
+  <a href="https://naturles1.vercel.app/unidades/fisica/energia/nuclear.html"><img src="assets/central-nuclear.jpg" width="32%" alt="Modelo 3D interactivo de una central nuclear"></a>
+  <a href="https://fuentes-de-energ-a.vercel.app"><img src="assets/atomo.jpg" width="32%" alt="Animación de la nube electrónica de un átomo"></a>
+</p>
+
+## Proyecto principal
+
+**[Ciencias Naturales · 1.° año](https://naturles1.vercel.app)** · [código](https://github.com/JavierPereyra2023/Naturles1)
+
+Química, Física y Biología para primer año de secundaria, con modelos 3D de órganos, centrales de energía y cohetes, evaluaciones interactivas y un podcast de 14 episodios.
+
+## Más proyectos
+
+- **[Explorando la materia](https://fuentes-de-energ-a.vercel.app)** · [código](https://github.com/JavierPereyra2023/Fuentes-de-Energ-a)<br>
+  Del átomo a la energía nuclear y las demás fuentes de energía, con modelos 3D.
+- **[Clases de electricidad y magnetismo](https://corriente-electrica.vercel.app)** · [código](https://github.com/JavierPereyra2023/Corriente-electrica)<br>
+  Apuntes imprimibles, de la corriente eléctrica a la óptica, con ejemplos resueltos.
+- **[Física · 5.° año](https://fisica-5.vercel.app)** · [código](https://github.com/JavierPereyra2023/fisica_5)<br>
+  Vectores, electricidad, magnetismo, circuitos y óptica, con simuladores.
+- **[Física para secundaria](https://4to-fisica.vercel.app)** · [código](https://github.com/JavierPereyra2023/4to-fisica-)<br>
+  Energía, calor y circuitos, con calculadora y cuestionario.
+- **[Filosofía e historia de la ciencia](https://filosof-a-experimental.vercel.app)** · [código](https://github.com/JavierPereyra2023/Filosof-a-Experimental-)<br>
+  Programa de 6.° año en siete unidades, con casos de estudio.
+
+## Con qué trabajo
+
+- **Base:** HTML, CSS y JavaScript
+- **3D y simulaciones:** Three.js y Canvas
+- **Fórmulas y estilos:** MathJax y Tailwind CSS
+- **Animaciones y gráficos:** Remotion y Python
+- **Publicación:** Vercel
+
+## Contacto
+
+¿Encontraste un error o tenés una sugerencia? Abrí un *issue* en el repositorio del sitio.
