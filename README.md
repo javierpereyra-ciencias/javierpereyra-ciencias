@@ -34,7 +34,7 @@ Estudiante de la Tecnicatura Universitaria en Inteligencia Artificial en la Univ
 <p><img src="assets/unahur.jpg" width="65%" alt="Edificio N.° 3 de la Universidad Nacional de Hurlingham"></p>
 
 - **[Cálculo · ejercicios resueltos](https://github.com/javierpereyra-ciencias/calculo-unahur)**<br>
-  Soluciones paso a paso para quienes cursan la materia. Unidades disponibles: funciones inversas (3), familias de funciones (4), límites (5), continuidad (6), derivadas (7) y teoremas con derivadas (8).
+  Soluciones paso a paso para quienes cursan la materia. Están las nueve unidades de la guía: números reales (1), funciones y plano cartesiano (2), funciones inversas (3), familias de funciones (4), límites (5), continuidad (6), derivadas (7), teoremas con derivadas (8) y estudio de funciones (9).
 
 ## Con qué trabajo
 
