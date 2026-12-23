@@ -27,6 +27,13 @@ Química, Física y Biología para primer año de secundaria, con modelos 3D de 
 - **[Filosofía e historia de la ciencia](https://filosof-a-experimental.vercel.app)** · [código](https://github.com/javierpereyra-ciencias/Filosof-a-Experimental-)<br>
   Programa de 6.° año en siete unidades, con casos de estudio.
 
+## Formación
+
+Estudiante de la Tecnicatura Universitaria en Inteligencia Artificial en la Universidad Nacional de Hurlingham (UNAHUR).
+
+- **[Cálculo · ejercicios resueltos](https://github.com/javierpereyra-ciencias/calculo-unahur)**<br>
+  Soluciones paso a paso para quienes cursan la materia. Primera unidad disponible: inyectividad, sobreyectividad e inversa.
+
 ## Con qué trabajo
 
 - **Base:** HTML, CSS y JavaScript
