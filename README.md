@@ -31,6 +31,8 @@ Química, Física y Biología para primer año de secundaria, con modelos 3D de 
 
 Estudiante de la Tecnicatura Universitaria en Inteligencia Artificial en la Universidad Nacional de Hurlingham (UNAHUR).
 
+<p><img src="assets/unahur.jpg" width="65%" alt="Edificio N.° 3 de la Universidad Nacional de Hurlingham"></p>
+
 - **[Cálculo · ejercicios resueltos](https://github.com/javierpereyra-ciencias/calculo-unahur)**<br>
   Soluciones paso a paso para quienes cursan la materia. Primera unidad disponible: inyectividad, sobreyectividad e inversa.
 
