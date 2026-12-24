@@ -37,6 +37,8 @@ Estudiante de la Tecnicatura Universitaria en Inteligencia Artificial en la Univ
   Soluciones paso a paso para quienes cursan la materia. Están las nueve unidades de la guía: números reales (1), funciones y plano cartesiano (2), funciones inversas (3), familias de funciones (4), límites (5), continuidad (6), derivadas (7), teoremas con derivadas (8) y estudio de funciones (9).
 - **[Álgebra Lineal · ejercicios resueltos](https://github.com/javierpereyra-ciencias/algebra-lineal-unahur)**<br>
   Soluciones paso a paso de las seis unidades de la guía: sistemas de ecuaciones (1), matrices (2), determinantes (3), vectores, rectas y planos (4), espacios vectoriales (5) y autovalores (6). Incluye diez modelos de parciales y finales.
+- **[Matemática para Informática 1 · ejercicios resueltos](https://github.com/javierpereyra-ciencias/matematica-para-informatica-unahur)**<br>
+  Soluciones paso a paso de cinco temas: lógica proposicional (1), razonamientos deductivos (2), divisibilidad entera (3), cuantificadores (4) y conjuntos (5).
 
 ## Con qué trabajo
 
